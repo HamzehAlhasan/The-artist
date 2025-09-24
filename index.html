@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      padding: 0;
+
+    }
+
+    .grid-contaner { 
+      display: grid;
+      gap: 9px ;
+      background-color: black;
+      height: 748px;
+      width: 748px;
+      grid-template-rows: 414px 130px 155px 22px 50px;
+      grid-template-columns: 320px 198px 153px 50px;
+
+    }
+
+    .picture-1 {
+      background-color: #E72F24;
+      grid-area: 1 / 1 / 2 / 2;
+
+    }
+
+    .picture-2   {
+      background-color: #F0F1EC;
+      grid-area: 1 / 2 / 2 / 5;
+
+    }
+    
+    .picture-3 {
+      background-color: #F0F1EC;
+      grid-area: 2 / 1 / 4 / 2;
+
+    }
+
+    .picture-4 {
+      background-color: #F0F1EC;
+      grid-area: 2 / 2 / 4 / 4;
+
+    }
+
+    .picture-5 {
+      background-color: #004592;
+      grid-area: 2 / 4 / 3 / 5;
+      border-bottom: 10px solid black;
+
+    }
+
+    .picture-6 {
+      background-color: #F0F1EC;
+      grid-area: 4 / 1 / 5 / 2;
+
+    }
+
+
+    .picture-7 {
+      background-color: #F9D01E;
+      grid-area: 4 / 2 / 5 / 3;
+      
+    }
+
+    .picture-8 {
+      background-color: #232629;
+      grid-area: 4 / 3 / 5 / 4;
+      
+    }
+
+    .picture-9 {
+      background-color: #F0F1EC;
+      grid-area: 3 / 4 / 5 / 5;
+      
+    }
+
+    .picture-10 {
+      background-color: #8a98a4;
+      grid-area: 5 / 1 / 5 / 5;
+      margin: 0;
+      border: #232629 solid 2px;
+      
+    }
+
+    .hamzeh {
+      display: flex;
+      justify-content: center;
+      font-size: 41px;
+      font-style: italic;
+      font-weight: bold;
+      margin-left: 5px;
+    }
+
+
+
+
+
+
+
+  </style>
+</head>
+
+<body>
+  <div class="grid-contaner">
+    <div class="picture-1"></div>
+    <div class="picture-2"></div>
+    <div class="picture-3"></div>  
+    <div class="picture-4"></div>  
+    <div class="picture-5"></div>  
+    <div class="picture-6"></div>  
+    <div class="picture-7"></div>  
+    <div class="picture-8"></div>  
+    <div class="picture-9"></div>  
+    <div class="picture-10"><div class="hamzeh">Hamzeh Al-Hasan</div></div>  
+  </div>
+</body>
+
+</html>
